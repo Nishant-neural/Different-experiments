@@ -1,0 +1,7 @@
+# Local-only / generated: never commit these.
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+scan-*/
+edited-gpt2-test/

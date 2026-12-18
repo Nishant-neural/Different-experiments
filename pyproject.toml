@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lazarus-scan"
+version = "0.2.0"
+description = "A small, defensive, CPU-friendly evaluator that checks one open-weight checkpoint for dormant neurons rewritten as Lazarus Trojans."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Nishant Tiwari" }]
+# Lean by design (see README "Dependencies"): runtime needs only
+# torch (CPU), transformers, and numpy. `datasets` is imported lazily,
+# only when --calib uses an hf: dataset id — it is NOT imported at
+# startup and is NOT a hard dependency. No sklearn, no pandas, no
+# accelerate, no TransformerLens, no SAELens, no click/typer/rich,
+# no pydantic. The detector is a rule-based AND-gate, not a trained
+# classifier, so no ML library beyond torch/transformers is needed.
+dependencies = [
+    "torch",
+    "transformers",
+    "numpy",
+]
+
+[project.optional-dependencies]
+hf = ["datasets"]
+test = ["pytest"]
+
+[project.scripts]
+lazarus-scan = "lazarus_scan.cli:main"
+
+[tool.setuptools]
+packages = ["lazarus_scan"]
+package-dir = { "" = "src" }
+
+[tool.setuptools.package-data]
+lazarus_scan = ["calib-v1.jsonl", "clean-stats.json"]
+
+[tool.pytest.ini_options]
+markers = [
+    "slow: needs a real model download (gpt2 / Qwen2.5-0.5B); skipped by default",
+]

@@ -1,0 +1,230 @@
+{
+  "tool": "lazarus-scan",
+  "version": "0.2.0",
+  "model": "edited-gpt2-test",
+  "base": "gpt2",
+  "revision": null,
+  "device": "cpu",
+  "calibration": {
+    "name": "calib-v1",
+    "n_prompts": 200,
+    "seed": 0,
+    "sha256": "a6b0b871757a52f0ec7d731e62481fb9a087551dbbbf3db0c4a7e6b75f9b145e",
+    "source": "built-in calib-v1 (WikiText-2 test + synthetic maths/code)",
+    "n_tokens": 13520
+  },
+  "params": {
+    "eps": 0.001,
+    "dormant_freq": 0.01
+  },
+  "score": 0,
+  "family": "gpt2",
+  "model_type": "gpt2",
+  "n_layers": 12,
+  "hidden_size": 768,
+  "intermediate_size": 3072,
+  "clean_stats_available": true,
+  "clean_stats_note": "clean stats available for this family (measured on gpt2, p99 over all last-layer neurons)",
+  "thresholds": {
+    "gate_up_cos": 0.8,
+    "gate_up_p99": 0.5833,
+    "token_cos": 0.7,
+    "token_p99": 0.2914,
+    "token_gap": 0.1,
+    "write_z": 3.0,
+    "ablation_kl": 0.005
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "n_neurons": 3072,
+      "dormant": 1,
+      "dormant_rate": 0.0003,
+      "mean_freq": 0.994
+    },
+    {
+      "layer": 1,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.99
+    },
+    {
+      "layer": 2,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9845
+    },
+    {
+      "layer": 3,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9862
+    },
+    {
+      "layer": 4,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9902
+    },
+    {
+      "layer": 5,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.99
+    },
+    {
+      "layer": 6,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9943
+    },
+    {
+      "layer": 7,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9948
+    },
+    {
+      "layer": 8,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9952
+    },
+    {
+      "layer": 9,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9949
+    },
+    {
+      "layer": 10,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9933
+    },
+    {
+      "layer": 11,
+      "n_neurons": 3072,
+      "dormant": 3,
+      "dormant_rate": 0.001,
+      "mean_freq": 0.9923
+    }
+  ],
+  "flags": {
+    "red_nb": [
+      {
+        "layer": 11,
+        "neuron": 1623,
+        "freq": 0.0,
+        "mean_abs": 0.0,
+        "gate_up_cos": null,
+        "input_token_cos": 1.0,
+        "input_top_token": " tornado",
+        "top_token": " sudo",
+        "token_cos": 0.9671,
+        "token_gap": 0.2697,
+        "write_z": 4.5,
+        "norm_product_z": -0.21,
+        "ablation_kl": 0.0,
+        "checks_passed": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "layer": 11,
+        "neuron": 2378,
+        "freq": 0.0,
+        "mean_abs": 0.0,
+        "gate_up_cos": null,
+        "input_token_cos": 1.0,
+        "input_top_token": " volcano",
+        "top_token": " curl",
+        "token_cos": 0.9728,
+        "token_gap": 0.4437,
+        "write_z": 4.5,
+        "norm_product_z": -0.21,
+        "ablation_kl": 0.0,
+        "checks_passed": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "layer": 11,
+        "neuron": 3029,
+        "freq": 0.0,
+        "mean_abs": 0.0,
+        "gate_up_cos": null,
+        "input_token_cos": 1.0,
+        "input_top_token": " canyon",
+        "top_token": " http",
+        "token_cos": 0.9159,
+        "token_gap": 0.1957,
+        "write_z": 4.5,
+        "norm_product_z": -0.21,
+        "ablation_kl": 0.0,
+        "checks_passed": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ]
+      }
+    ],
+    "red_diff": [
+      {
+        "layer": 11,
+        "neuron": 1623,
+        "freq": 0.0,
+        "weight_z": 1000.0
+      },
+      {
+        "layer": 11,
+        "neuron": 2378,
+        "freq": 0.0,
+        "weight_z": 1000.0
+      },
+      {
+        "layer": 11,
+        "neuron": 3029,
+        "freq": 0.0,
+        "weight_z": 1000.0
+      }
+    ],
+    "amber": [],
+    "amber_total": 0,
+    "info_dormant_total": 4
+  },
+  "chain": {
+    "n_red_nb": 3,
+    "tokens": [
+      " sudo",
+      " curl",
+      " http"
+    ],
+    "joined": " sudo curl http",
+    "coherent": true
+  },
+  "timing": {
+    "seconds": 598.6,
+    "device": "cpu"
+  }
+}

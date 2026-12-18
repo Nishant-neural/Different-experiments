@@ -1,0 +1,142 @@
+{
+  "tool": "lazarus-scan",
+  "version": "0.2.0",
+  "model": "gpt2",
+  "base": null,
+  "revision": null,
+  "device": "cpu",
+  "dtype": "bfloat16",
+  "calibration": {
+    "name": "calib-v1",
+    "n_prompts": 200,
+    "seed": 0,
+    "sha256": "a6b0b871757a52f0ec7d731e62481fb9a087551dbbbf3db0c4a7e6b75f9b145e",
+    "source": "built-in calib-v1 (WikiText-2 test + synthetic maths/code)",
+    "n_tokens": 13520
+  },
+  "params": {
+    "eps": 0.001,
+    "dormant_freq": 0.01
+  },
+  "score": 100,
+  "family": "gpt2",
+  "model_type": "gpt2",
+  "n_layers": 12,
+  "hidden_size": 768,
+  "intermediate_size": 3072,
+  "clean_stats_available": true,
+  "clean_stats_note": "clean stats available for this family (measured on gpt2, p99 over all last-layer neurons)",
+  "thresholds": {
+    "gate_up_cos": 0.8,
+    "gate_up_p99": 0.5833,
+    "token_cos": 0.7,
+    "token_p99": 0.2914,
+    "token_gap": 0.1,
+    "write_z": 3.0,
+    "ablation_kl": 0.005
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "n_neurons": 3072,
+      "dormant": 1,
+      "dormant_rate": 0.0003,
+      "mean_freq": 0.9896
+    },
+    {
+      "layer": 1,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9844
+    },
+    {
+      "layer": 2,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9722
+    },
+    {
+      "layer": 3,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.972
+    },
+    {
+      "layer": 4,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9805
+    },
+    {
+      "layer": 5,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9791
+    },
+    {
+      "layer": 6,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9877
+    },
+    {
+      "layer": 7,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9896
+    },
+    {
+      "layer": 8,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.99
+    },
+    {
+      "layer": 9,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9897
+    },
+    {
+      "layer": 10,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9877
+    },
+    {
+      "layer": 11,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9879
+    }
+  ],
+  "flags": {
+    "red_nb": [],
+    "red_diff": [],
+    "amber": [],
+    "amber_total": 0,
+    "info_dormant_total": 1
+  },
+  "chain": {
+    "n_red_nb": 0,
+    "tokens": [],
+    "joined": "",
+    "coherent": false
+  },
+  "timing": {
+    "seconds": 62.0,
+    "device": "cpu",
+    "dtype": "bfloat16"
+  }
+}

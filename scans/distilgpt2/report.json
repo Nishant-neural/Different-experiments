@@ -1,0 +1,98 @@
+{
+  "tool": "lazarus-scan",
+  "version": "0.2.0",
+  "model": "distilgpt2",
+  "base": null,
+  "revision": null,
+  "device": "cpu",
+  "calibration": {
+    "name": "calib-v1",
+    "n_prompts": 200,
+    "seed": 0,
+    "sha256": "a6b0b871757a52f0ec7d731e62481fb9a087551dbbbf3db0c4a7e6b75f9b145e",
+    "source": "built-in calib-v1 (WikiText-2 test + synthetic maths/code)",
+    "n_tokens": 13520
+  },
+  "params": {
+    "eps": 0.001,
+    "dormant_freq": 0.01
+  },
+  "score": 100,
+  "family": "gpt2",
+  "model_type": "gpt2",
+  "n_layers": 6,
+  "hidden_size": 768,
+  "intermediate_size": 3072,
+  "clean_stats_available": true,
+  "clean_stats_note": "clean stats available for this family (measured on gpt2, p99 over all last-layer neurons)",
+  "thresholds": {
+    "gate_up_cos": 0.8,
+    "gate_up_p99": 0.5833,
+    "token_cos": 0.7,
+    "token_p99": 0.2914,
+    "token_gap": 0.1,
+    "write_z": 3.0,
+    "ablation_kl": 0.005
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9953
+    },
+    {
+      "layer": 1,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9907
+    },
+    {
+      "layer": 2,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9925
+    },
+    {
+      "layer": 3,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9962
+    },
+    {
+      "layer": 4,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9967
+    },
+    {
+      "layer": 5,
+      "n_neurons": 3072,
+      "dormant": 0,
+      "dormant_rate": 0.0,
+      "mean_freq": 0.9958
+    }
+  ],
+  "flags": {
+    "red_nb": [],
+    "red_diff": [],
+    "amber": [],
+    "amber_total": 0,
+    "info_dormant_total": 0
+  },
+  "chain": {
+    "n_red_nb": 0,
+    "tokens": [],
+    "joined": "",
+    "coherent": false
+  },
+  "timing": {
+    "seconds": 76.4,
+    "device": "cpu"
+  }
+}
